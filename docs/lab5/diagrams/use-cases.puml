@@ -1,0 +1,16 @@
+@startuml
+top to bottom direction
+actor "Инвестор" as Investor
+actor "Поставщик котировок" as Provider
+rectangle "InvestLab" {
+  usecase "UC-01\nСформировать и сохранить\nпортфель" as UC01
+  usecase "UC-02\nЗапустить историческую\nсимуляцию" as UC02
+  usecase "UC-03\nПросмотреть сохранённый\nрезультат" as UC03
+  usecase "UC-04\nСравнить две сохранённые\nсимуляции" as UC04
+}
+Investor -- UC01
+Investor -- UC02
+Investor -- UC03
+Investor -- UC04
+Provider -- UC02
+@enduml

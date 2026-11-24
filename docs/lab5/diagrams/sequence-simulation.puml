@@ -1,0 +1,32 @@
+@startuml
+autonumber
+actor Инвестор
+participant "Qt6 MainWindow" as UI
+participant "MarketData" as MD
+participant "Внешний API" as Provider
+participant "investlab_core / Engine" as Engine
+database "SQLite Storage" as DB
+Инвестор -> UI : Запустить моделирование(параметры)
+UI -> UI : Проверить параметры
+alt параметры неверны
+  UI --> Инвестор : Показать ошибку формы
+else параметры корректны
+  alt демо-режим
+    UI -> MD : loadDemo(активы)
+  else сетевой режим
+    UI -> MD : fetch(активы, период, ключ)
+    MD ->> Provider : HTTPS-запрос котировок
+    Provider -->> MD : CSV / ошибка
+  end
+  MD --> UI : котировки / ошибка
+  alt ошибка или неполные данные
+    UI --> Инвестор : Показать причину, расчёт не запускать
+  else данные пригодны
+    UI -> Engine : simulate(настройки, котировки)
+    Engine --> UI : кривая и метрики
+    UI -> DB : saveRun(конфигурация, результат)
+    DB --> UI : сохранено / ошибка записи
+    UI --> Инвестор : Показать график и сводку
+  end
+end
+@enduml
