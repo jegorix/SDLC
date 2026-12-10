@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="841.8897637795277" height="595.2755905511812" preserveAspectRatio="xMinYMin meet" viewBox="0 0 841 595" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="841.8897637795277" height="595.2755905511812"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-595)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0.0" width="841.8897637795277" height="595.2755905511812" style="stroke: none; stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="457.27559055118115" width="220" height="85.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="519.2755905511812" width="220" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="94.33203125" y="526.2755905511812" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1052) scale(1,-1)">SimulationForm</text>
+			<text x="38" y="506.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1012) scale(1,-1)">− lastResult : SimulationResult [0..1]</text>
+			<polyline points="30 501.2756, 250 501.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<text x="38" y="488.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,976) scale(1,-1)">+ submit(request : SimulationRequest)</text>
+			<text x="38" y="475.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,950) scale(1,-1)">+ showResult(result : SimulationResult)</text>
+			<rect x="293" y="442.27559055118115" width="232" height="100.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="293" y="519.2755905511812" width="232" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="356.98046875" y="526.2755905511812" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1052) scale(1,-1)">SimulationService</text>
+			<text x="301" y="506.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1012) scale(1,-1)">− quotes : QuoteSource</text>
+			<text x="301" y="493.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,986) scale(1,-1)">− engine : SimulationEngine</text>
+			<text x="301" y="480.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,960) scale(1,-1)">− repository : SQLiteRepository</text>
+			<polyline points="293 475.2756, 525 475.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<text x="301" y="462.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,924) scale(1,-1)">+ run(request : SimulationRequest) : void</text>
+			<text x="301" y="449.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,898) scale(1,-1)">− validateCoverage(quotes : QuoteSeries)</text>
+			<rect x="571" y="467.27559055118115" width="239" height="75.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="571" y="519.2755905511812" width="239" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="639.8310546875" y="526.2755905511812" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1052) scale(1,-1)">SimulationEngine</text>
+			<text x="579" y="506.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,1012) scale(1,-1)">+ calculate(request : SimulationRequest,</text>
+			<text x="579" y="493.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,986) scale(1,-1)">    quotes : QuoteSeries) : SimulationResult</text>
+			<rect x="30" y="332.27559055118115" width="220" height="66.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="364.27559055118115" width="220" height="34.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="117.735107421875" y="386.27559055118115" style="font-family: Arial; font-size: 9px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,772) scale(1,-1)">«interface»</text>
+			<text x="102.3271484375" y="371.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,742) scale(1,-1)">QuoteSource</text>
+			<text x="38" y="351.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,702) scale(1,-1)">+ load(request : SimulationRequest)</text>
+			<text x="38" y="338.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,676) scale(1,-1)">    : QuoteSeries</text>
+			<rect x="300" y="272.27559055118115" width="218" height="101.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="300" y="350.27559055118115" width="218" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="354.66015625" y="357.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,714) scale(1,-1)">SimulationRequest</text>
+			<text x="308" y="337.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,674) scale(1,-1)">− fromDate : Date</text>
+			<text x="308" y="324.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,648) scale(1,-1)">− toDate : Date</text>
+			<text x="308" y="311.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,622) scale(1,-1)">− initialCapital : Decimal</text>
+			<text x="308" y="298.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,596) scale(1,-1)">− strategy : StrategyKind</text>
+			<polyline points="300 293.2756, 518 293.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<text x="308" y="280.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,560) scale(1,-1)">+ validate() : Boolean</text>
+			<rect x="571" y="289.27559055118115" width="239" height="87.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="571" y="353.27559055118115" width="239" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="641.4951171875" y="360.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,720) scale(1,-1)">SimulationResult</text>
+			<text x="579" y="340.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,680) scale(1,-1)">− finalCapital : Decimal</text>
+			<text x="579" y="327.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,654) scale(1,-1)">− profit : Decimal</text>
+			<text x="579" y="314.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,628) scale(1,-1)">− contributionRoi : Decimal</text>
+			<text x="579" y="301.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,602) scale(1,-1)">− maxDrawdown : Decimal</text>
+			<rect x="30" y="227.27559055118115" width="220" height="53.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="257.27559055118115" width="220" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="85.6572265625" y="264.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,528) scale(1,-1)">DemoQuoteSource</text>
+			<text x="38" y="244.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,488) scale(1,-1)">+ load(request : SimulationRequest)</text>
+			<text x="38" y="231.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,462) scale(1,-1)">    : QuoteSeries</text>
+			<rect x="30" y="128.27559055118115" width="220" height="53.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="158.27559055118115" width="220" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="92.662109375" y="165.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,330) scale(1,-1)">ApiQuoteSource</text>
+			<text x="38" y="145.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,290) scale(1,-1)">+ load(request : SimulationRequest)</text>
+			<text x="38" y="132.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,264) scale(1,-1)">    : QuoteSeries</text>
+			<rect x="300" y="155.27559055118115" width="218" height="58.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="300" y="190.27559055118115" width="218" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="360.671875" y="197.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,394) scale(1,-1)">PortfolioPosition</text>
+			<text x="308" y="177.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,354) scale(1,-1)">− ticker : String</text>
+			<text x="308" y="164.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,328) scale(1,-1)">− weight : Decimal</text>
+			<rect x="571" y="155.27559055118115" width="239" height="58.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="571" y="190.27559055118115" width="239" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="657.1689453125" y="197.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,394) scale(1,-1)">EquityPoint</text>
+			<text x="579" y="177.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,354) scale(1,-1)">− date : Date</text>
+			<text x="579" y="164.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,328) scale(1,-1)">− capital : Decimal</text>
+			<rect x="571" y="36.27559055118115" width="239" height="77.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="571" y="90.27559055118115" width="239" height="23.0" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
+			<text x="639.8251953125" y="97.27559055118115" style="font-family: Arial; font-weight: bold; font-size: 12px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,194) scale(1,-1)">SQLiteRepository</text>
+			<text x="579" y="77.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,154) scale(1,-1)">+ saveRun(result : SimulationResult,</text>
+			<text x="579" y="64.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,128) scale(1,-1)">    request : SimulationRequest) : RunId</text>
+			<text x="579" y="51.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,102) scale(1,-1)">+ loadRun(id : RunId) : SimulationResult [0..1]</text>
+			<polyline points="250 502.2756, 293 502.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="283 506.2756, 293 502.2756, 283 498.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="525 502.2756, 571 502.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="561 506.2756, 571 502.2756, 561 498.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="330 442.2756, 330 417.2756, 143 417.2756, 143 398.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="147 408.2756, 143 398.2756, 139 408.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="420 442.2756, 420 373.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<polyline points="424 383.2756, 420 373.2756, 416 383.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="500 442.2756, 500 417.2756, 545 417.2756, 545 83.27559, 571 83.27559" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="561 87.27559, 571 83.27559, 561 79.27559" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polyline points="143 280.2756, 143 332.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<polygon points="139 322.2756, 143 332.2756, 147 322.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="30 155.2756, 15 155.2756, 15 362.2756, 30 362.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<polygon points="20 366.2756, 30 362.2756, 20 358.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<polyline points="697 467.2756, 697 376.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd; stroke-dasharray: 4, 3;"/>
+			<polyline points="701 386.2756, 697 376.2756, 693 386.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<text x="708" y="420.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,840) scale(1,-1)">«create»</text>
+			<polyline points="407 272.2756, 407 213.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polygon points="407 272.2756, 403 264.2756, 407 256.2756, 411 264.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: rgb(8%,8%,8%); fill-rule: evenodd;"/>
+			<text x="417" y="255.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,510) scale(1,-1)">1</text>
+			<text x="417" y="219.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,438) scale(1,-1)">1..8</text>
+			<polyline points="692 289.2756, 692 213.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: None; fill-rule: evenodd;"/>
+			<polygon points="692 289.2756, 688 281.2756, 692 273.2756, 696 281.2756" style="stroke: rgb(8%,8%,8%); stroke-linecap: butt; stroke-width: 0.95; fill: rgb(8%,8%,8%); fill-rule: evenodd;"/>
+			<text x="703" y="270.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,540) scale(1,-1)">1</text>
+			<text x="703" y="219.27559055118115" style="font-family: Arial; font-size: 10px;fill: rgb(8%,8%,8%); stroke:none;" transform="translate(0,438) scale(1,-1)">1..*</text>
+		</g>
+	</g>
+</svg>
